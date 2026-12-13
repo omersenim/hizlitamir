@@ -48,6 +48,10 @@ Kartlar bölümü tasarımdaki ölçülerle kodlandı (kart 292×150 px, aralık
 |---|---|
 | ![Figma kartları](images/tasarim-kartlar.png) | ![Sitedeki kartlar](images/site-kartlar.png) |
 
+## Grid Garden
+
+![Grid Garden son ekran](images/grid-garden.jpeg)
+
 ## Çalıştırma
 
 `index.html` dosyasını tarayıcıda açmak yeterlidir. MAMP kullanılıyorsa klasörü `htdocs/hizlitamir` içine koyup `http://localhost:8888/hizlitamir/` adresi açılır.
