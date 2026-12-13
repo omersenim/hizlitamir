@@ -2,6 +2,8 @@
 
 Telefon ve bilgisayar tamiri yapan küçük bir servis için hazırlanmış statik web sitesi. Ödev projesidir, adres ve telefon bilgileri örnektir.
 
+Canlı adres: https://omersenim.github.io/hizlitamir/
+
 ## Sayfada neler var
 
 - Arıza bildirim formu (cihaz, marka-model, arıza, ad soyad, telefon). Tüm alanlar zorunludur. Gönderilince bildirim e-posta uygulamasında hazır açılır ve teşekkür mesajı gösterilir.
