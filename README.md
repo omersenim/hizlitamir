@@ -42,6 +42,12 @@ Düzeltilenler:
 
 Ana sayfa tasarımı Figma'da hazırlandı: https://www.figma.com/design/tXBLXTfJPSi58LFQqI0Hm4/
 
+Kartlar bölümü tasarımdaki ölçülerle kodlandı (kart 292×150 px, aralık 24 px, köşe 8 px):
+
+| Figma tasarımı | Sitedeki hali |
+|---|---|
+| ![Figma kartları](images/tasarim-kartlar.png) | ![Sitedeki kartlar](images/site-kartlar.png) |
+
 ## Çalıştırma
 
 `index.html` dosyasını tarayıcıda açmak yeterlidir. MAMP kullanılıyorsa klasörü `htdocs/hizlitamir` içine koyup `http://localhost:8888/hizlitamir/` adresi açılır.
