@@ -36,6 +36,10 @@ Düzeltilenler:
 2. Klavyeyle gezerken bağlantı ve düğmelerde görünür odak çizgisi eklendi.
 3. "Ana içeriğe geç" bağlantısı ve `main` alanı eklendi, yıldızlara `role="img"` ve açıklama verildi.
 
+## Tasarım
+
+Ana sayfa tasarımı Figma'da hazırlandı: https://www.figma.com/design/tXBLXTfJPSi58LFQqI0Hm4/
+
 ## Çalıştırma
 
 `index.html` dosyasını tarayıcıda açmak yeterlidir. MAMP kullanılıyorsa klasörü `htdocs/hizlitamir` içine koyup `http://localhost:8888/hizlitamir/` adresi açılır.
