@@ -1,0 +1,39 @@
+<section id="sss" class="bolum gri">
+    <div class="kap dar">
+        <h2>Sık sorulan sorular</h2>
+        <p class="alt">Cihazınızı bırakmadan önce aklınıza takılanlar.</p>
+
+        <details>
+            <summary>Cihazımdaki verilere ne olur?</summary>
+            <p>Onarım sırasında verilerinize bakmayız ve hiçbir şeyi silmeyiz. Yine de cihazı bırakmadan önce yedek almanızı öneririz.</p>
+        </details>
+        <details>
+            <summary>Onarım ne kadar sürer?</summary>
+            <p>Ekran ve batarya değişimi genelde aynı gün biter. Parça sipariş gerekiyorsa size önceden haber veririz.</p>
+        </details>
+        <details>
+            <summary>Garanti neleri kapsar?</summary>
+            <p>Değiştirdiğimiz parçanın üretim hatalarını kapsar. Düşme, kırılma ve sıvı teması garanti dışıdır.</p>
+        </details>
+        <details>
+            <summary>Fiyat sonradan değişir mi?</summary>
+            <p>Cihaza baktıktan sonra kesin fiyatı söyleriz. Onayınız olmadan ek ücret çıkarmayız.</p>
+        </details>
+        <details>
+            <summary>Ödemeyi nasıl yapabilirim?</summary>
+            <p>Nakit veya kartla, cihazı teslim alırken ödersiniz. Önceden para istemeyiz.</p>
+        </details>
+        <details>
+            <summary>Cihaz tamir edilemezse ne olur?</summary>
+            <p>Tamir edemezsek ücret almayız, cihazınızı olduğu gibi geri veririz.</p>
+        </details>
+    </div>
+</section>
+
+<style>
+.sss details { background: #fff; border: 1px solid var(--cizgi); border-radius: 8px; margin-bottom: 10px; }
+.sss summary { position: relative; padding: 12px 40px 12px 16px; font-weight: 600; cursor: pointer; list-style: none; min-height: 44px; }
+.sss summary::after { content: "+"; position: absolute; right: 16px; color: var(--ana); font-size: 20px; }
+.sss details[open] summary::after { content: "−"; }
+.sss details p { margin: 0; padding: 0 16px 14px; }
+</style>

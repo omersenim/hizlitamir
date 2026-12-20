@@ -52,6 +52,47 @@ Kartlar bölümü tasarımdaki ölçülerle kodlandı (kart 292×150 px, aralık
 
 ![Grid Garden son ekran](images/grid-garden.jpeg)
 
+## İstem karşılaştırması
+
+Siteye "Sık sorulan sorular" bölümü eklemek için iki istem yazıldı. İstemler ve kötü sonucun kodu `istem-denemesi/` klasöründe.
+
+**Kötü istem**
+
+> Siteme sık sorulan sorular bölümü ekle.
+
+**İyi istem** (tam hâli `istem-denemesi/iyi-istem.txt`): sitenin ne olduğunu ve hedef kitleyi anlatıyor, 6 sorunun konusunu veriyor, mevcut sınıfları ve CSS değişkenlerini kullanmasını, JavaScript ve dış kaynak kullanmamasını, yazı boyutu, dokunma alanı ve kontrast değerlerini istiyor, çıktının sadece HTML ve CSS olmasını söylüyor.
+
+Denetim listesi (her madde 1 puan):
+
+| # | Kriter | Kötü istem | İyi istem (ilk hâli) | İyi istem (düzeltilmiş) |
+|---|---|---|---|---|
+| 1 | Mevcut sınıfları kullanıyor (`bolum`, `kap`, `h2`) | 0 | 1 | 1 |
+| 2 | Renkler CSS değişkeninden, sabit renk yok | 0 | 1 | 1 |
+| 3 | JavaScript ve dış kaynak yok | 0 | 1 | 1 |
+| 4 | Anlamlı HTML (`details`/`summary`, tek `h1`) | 0 | 1 | 1 |
+| 5 | Klavyeyle gezerken odak sitenin stiliyle görünüyor | 0 | 0 | 1 |
+| 6 | Soru satırı en az 44 px, yazı en az 16 px | 0 | 0 | 1 |
+| 7 | Kontrast en az 4.5:1 | 0 | 1 | 1 |
+| 8 | 375 px genişlikte yatay taşma yok | 1 | 1 | 1 |
+| 9 | Cevaplar açık ve güven veriyor | 0 | 1 | 1 |
+| 10 | Sadece istenen parça, sayfanın yapısı bozulmuyor | 0 | 1 | 1 |
+| | **Toplam** | **1 / 10** | **8 / 10** | **10 / 10** |
+
+Kötü istemin kodunda sabit renkler (`lightblue`, `#999`, kontrast 1.86:1), `onclick` ile JavaScript, sayfada ikinci bir `h1`, 11 px yazı ve "Değişir.", "Evet var." gibi bilgi vermeyen cevaplar çıktı. Soruları klavyeyle açmak da mümkün değil.
+
+## Denetim raporu
+
+İyi istemin kodu `istem-denemesi/iyi-sonuc-ilk-hali.html` dosyasında duruyor. Siteye eklenip tarayıcıda ölçülünce bulunan hatalar:
+
+| # | Hata | Etkisi | Düzeltme | Nasıl bulundu |
+|---|---|---|---|---|
+| 1 | CSS kuralları `.sss` diye yazılmış ama bölümde `sss` sınıfı yok, sadece `id` var | Hiçbir kural uygulanmadı: çerçeve yok, soru satırı 26 px, "+" simgesi yok | `<section>` etiketine `sss` sınıfı eklendi (soru satırı 26 px, düzeltince 50 px) | Tarayıcıda ölçüldü |
+| 2 | Soru satırındaki odak çizgisi sitenin odak stilinden farklı: tarayıcının ince turuncu çizgisi (1 px) | Klavyeyle gezerken diğer bağlantılarla tutarsız, zor seçiliyor | `.sss summary:focus-visible` kuralı eklendi (3 px mavi) | Tab ile gezip ölçüldü |
+| 3 | `list-style: none` Safari'deki üçgen işareti gizlemiyor | Safari'de "+" ile birlikte üçgen de görünebilir | `::-webkit-details-marker { display: none; }` eklendi | Kod incelemesi, Safari'de denenmedi |
+| 4 | "+" ve "−" simgeleri ekran okuyucuya metin olarak okunabilir | Her soruda "artı" gibi gereksiz bir söz duyulabilir | `content: "+" / ""` ile simgeye boş alternatif metin verildi | Kod incelemesi, ekran okuyucuyla denenmedi |
+
+Düzeltilmiş hâli sitede, `#sss` bölümünde. Bölüm eklenince art arda iki gri zemin oluşmasın diye form ve adres bölümlerinin zemin rengi değiştirildi, menüye "SSS" bağlantısı eklendi.
+
 ## Çalıştırma
 
 `index.html` dosyasını tarayıcıda açmak yeterlidir. MAMP kullanılıyorsa klasörü `htdocs/hizlitamir` içine koyup `http://localhost:8888/hizlitamir/` adresi açılır.

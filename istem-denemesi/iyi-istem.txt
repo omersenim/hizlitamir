@@ -1,0 +1,15 @@
+Hızlı Tamir Teknik Servis adlı telefon ve bilgisayar tamir sitesine (tek sayfa, düz HTML ve css/style.css, PHP ve JavaScript yok) "Sık sorulan sorular" bölümü ekle.
+
+Hedef kitle: telefonu bozulmuş, aceleci ve tedirgin, her yaştan kullanıcı. Amaç: cihazını bırakmadan önceki çekincelerini gidermek.
+
+İçerik: 6 soru. Veriler silinir mi, onarım ne kadar sürer, garanti neleri kapsar, fiyat sonradan değişir mi, ödeme nasıl yapılır, tamir edilemezse ne olur. Cevaplar 1-2 cümle, sade Türkçe, emoji yok.
+
+Teknik kurallar:
+- Her soru <details> ve <summary> ile açılıp kapansın.
+- Mevcut yapıyı kullan: <section class="bolum">, <div class="kap dar">, <h2>, <p class="alt">.
+- Renkleri sadece mevcut CSS değişkenlerinden al (--ana, --koyu, --acik, --vurgu, --uyari, --cizgi). Sabit renk kodu yazma.
+- Yazı en az 16 px, soru satırının yüksekliği en az 44 px, klavyeyle gezerken odak görünsün.
+- Yazı-zemin kontrastı en az 4.5:1, 375 px genişlikte yatay taşma olmasın.
+- Dış kaynak (font, ikon, CDN) kullanma.
+
+Çıktı: sadece eklenecek HTML bölümünü ve CSS kurallarını ver, kodun dışında açıklama yazma.

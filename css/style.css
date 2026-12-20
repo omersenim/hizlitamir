@@ -174,6 +174,15 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--ana); borde
     .garanti-satir { flex-direction: row; align-items: center; gap: 36px; }
 }
 
+/* sik sorulan sorular */
+.sss details { background: #fff; border: 1px solid var(--cizgi); border-radius: 8px; margin-bottom: 10px; }
+.sss summary { position: relative; padding: 12px 40px 12px 16px; font-weight: 600; cursor: pointer; list-style: none; min-height: 44px; }
+.sss summary::-webkit-details-marker { display: none; }
+.sss summary::after { content: "+"; content: "+" / ""; position: absolute; right: 16px; color: var(--ana); font-size: 20px; }
+.sss details[open] summary::after { content: "−"; content: "−" / ""; }
+.sss summary:focus-visible { outline: 3px solid var(--ana); outline-offset: 2px; }
+.sss details p { margin: 0; padding: 0 16px 14px; }
+
 /* odak ve ekran okuyucu */
 a:focus-visible, button:focus-visible { outline: 3px solid var(--ana); outline-offset: 2px; }
 .hero a:focus-visible { outline-color: #fff; }
